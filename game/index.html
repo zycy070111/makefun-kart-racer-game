@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Bay Grand Prix — a sunset kart racer</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #191233; }
+  body { display: grid; place-items: center; font-family: Verdana, Geneva, sans-serif; }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; display: block;
+           box-shadow: 0 18px 60px rgba(0,0,0,.55); cursor: pointer; outline: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" tabindex="0"
+  aria-label="Ember Bay Grand Prix, a kart racing game. W or Up to accelerate, A and D to steer, Shift to drift, Space to use an item."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
